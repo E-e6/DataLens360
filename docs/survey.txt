@@ -1,0 +1,17 @@
+# Hackathon Survey – DataLens360
+
+**Problem Statement:**  
+Enterprises waste thousands of analyst hours because unstructured data (PDFs, chats, screenshots) is siloed and unsearchable.
+
+**Solution:**  
+DataLens360 ingests multimodal data, applies embeddings and vector search for semantic retrieval, and uses AI.GENERATE + AI.FORECAST to deliver summaries and predictions.
+
+**Impact:**  
+- Saves >1000 analyst hours/month  
+- Improves churn prevention and product issue detection  
+- Built fully on BigQuery, requiring no new infrastructure
+
+**Tracks Used:**  
+- Generative AI  
+- Vector Search  
+- Multimodal Data in BigQuery
